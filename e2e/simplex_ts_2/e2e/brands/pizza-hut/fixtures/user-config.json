@@ -1,0 +1,29 @@
+{
+  "login":{ 
+    
+    "phone": "123456789",
+    
+    "otp_value": "123456",
+    
+    "wrong_otp": [1,2,3,4]
+  
+  },
+  
+  "profile":{
+  
+  "first_name":"Test",
+  "last_name":"Account",
+  "email":"mahad@gmail.com",
+  "mobile":"123456789",
+  "gender":"male",
+  "date_birth":"2024-03-11",
+  
+   "dob":{
+  
+    "day":"11",
+    "month":"03",
+    "year":"2024"
+  
+   }
+  }
+}

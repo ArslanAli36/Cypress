@@ -1,0 +1,32 @@
+{
+  "login":{ 
+    
+    "phone": "3334341835",
+    
+    "otp_value": {
+      
+      "otp_value_1": "",
+      "otp_value_2": "",
+      "otp_value_3": "",
+      "otp_value_4": ""
+  
+  }},
+  
+  "profile":{
+  
+  "first_name":"Arslan",
+  "last_name":"Ali",
+  "email":"arslanali_3@hotmail.com",
+  "mobile":"3334341835",
+  "gender":"Female",
+  "date_birth":"1988-02-07",
+  
+   "dob":{
+  
+    "day":"07",
+    "month":"02",
+    "year":"1988"
+  
+   }
+  }
+  }

@@ -1,0 +1,30 @@
+npx cypress run --headed --spec cypress/e2e/tests/test_cases/kfc_test_cases.cy.js --browser chrome
+npx cypress run --headed --spec cypress/e2e/tests/kfc/login_test_kfc.cy.js --browser chrome
+npx cypress run --headed --spec cypress/e2e/tests/kfc/menu_test_kfc.cy.js --browser chrome
+npx cypress run --headed --spec cypress/e2e/tests/dominos/login_test_dominos.cy.js --browser chrome
+npx cypress run --headed --spec cypress/e2e/tests/dominos/menu_test_dominos.cy.js --browser chrome
+
+
+
+
+
+
+
+
+npm i --save-dev cypress-mochawesome-reporter
+
+const { defineConfig } = require('cypress');
+
+module.exports = defineConfig({
+  reporter: 'cypress-mochawesome-reporter',
+  e2e: {
+    setupNodeEvents(on, config) {
+      require('cypress-mochawesome-reporter/plugin')(on);
+    },
+  },
+});
+
+
+
+
+
